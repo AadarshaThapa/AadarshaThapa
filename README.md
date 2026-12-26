@@ -75,7 +75,7 @@ future_goals: [AI/ML Developer, Custom ROM/Kernel Developer, Web Security]
 
 If you have an **offer, opportunity, or introduction** that might make my life more interesting, feel free to email me at:
 
-📩 **thapaaadarsha73@gmail.com**
+📩 **aadarshathapa819@gmail.com**
 
 I'll definitely respond to those proposals that are a **good match for my schedule and interests.**
 
